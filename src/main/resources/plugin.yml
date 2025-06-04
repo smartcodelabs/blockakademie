@@ -1,20 +1,40 @@
-main: ${PACKAGE}.${NAME}
-name: ${NAME}
-version: "${VERSION}"
-api-version: "1.21.1"
+main: de.smartcodelabs.blockakademie.BlockAkademie
+name: BlockAkademie
+version: "0.1"
+api-version: "1.21.4"
 author: AUTHOR
 description: DESCRIPTION
+depend: [Citizens, Vault]
 commands:
-  ex:
-    description: Base command for EXAMPLE
-    usage: "For a list of commands, type /ex help"
-    aliases: example
+  setcardvalue:
+    description: Setzt einen Wert für die Karte in deiner Hand.
+    usage: /setcardvalue <wert>
+    permission: blockakademie.setcardvalue
+
+  getcardvalue:
+    description: Zeigt den Wert der Karte in deiner Hand an.
+    usage: /getcardvalue
+    permission: blockakademie.getcardvalue
+
+  blockakademie:
+    description: BlockAkademie Admin Command
+    usage: /blockakademie reload
+    permission: blockakademie.admin
+  testcard:
+    description: Erzeugt eine Testkarte mit Symbol oder Zahl
+    usage: /testcard <Symbol>
+  imagecard:
+    description: Erzeugt eine Testkarte mit Symbol oder Zahl
+    usage: /imagecard <Symbol>
 permissions:
-  example.test:
+  blockakademie.test:
     description: DESCRIPTION
     default: true
-  example.*:
+  blockakademie.*:
     description: Grants all other permissions
     default: false
     children:
       example.test: true
+  blockakademie.admin:
+    description: Erlaubt Zugriff auf Admin-Commands von BlockAkademie
+    default: op

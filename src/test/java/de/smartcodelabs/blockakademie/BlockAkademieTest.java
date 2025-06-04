@@ -1,13 +1,13 @@
-package com.crimsonwarpedcraft.exampleplugin;
+package de.smartcodelabs.blockakademie;
 
 import org.junit.jupiter.api.Test;
 
 /**
- * Tests for ExamplePlugin.
+ * Tests for BlockAkademie.
  *
  * @author Copyright (c) Levi Muniz. All Rights Reserved.
  */
-public class ExamplePluginTest {
+public class BlockAkademieTest {
 
   @Test
   public void onEnable() {
