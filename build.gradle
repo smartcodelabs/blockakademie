@@ -80,7 +80,7 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.12.2'
 
     compileOnly 'net.milkbowl.vault:VaultAPI:1.7'
-    compileOnly 'net.citizensnpcs:citizensapi:2.0.30-SNAPSHOT'
+    compileOnly 'net.citizensnpcs:citizensapi:2.0.38-SNAPSHOT'
 }
 
 test {
